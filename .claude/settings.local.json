@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/hazielgmz/Proyectos/**)",
+      "Bash(fvm flutter *)",
+      "Bash(flutter analyze *)",
+      "Bash(/Users/hazielgmz/fvm/versions/stable/bin/flutter analyze *)",
+      "Bash(/Users/hazielgmz/development/flutter/bin/flutter analyze *)",
+      "Read(//Users/hazielgmz/**)"
+    ]
+  }
+}
